@@ -78,6 +78,7 @@ Also, a listed repository should be excluded if:
 | [Awesome OpenCode](https://github.com/awesome-opencode/awesome-opencode) | Open code tools and resources. | ![GitHub stars](https://img.shields.io/github/stars/awesome-opencode/awesome-opencode.svg?cacheSeconds=172800) |
 | [Awesome Project Ideas](https://github.com/NirantK/awesome-project-ideas) | Practical deep learning and machine learning project ideas. | ![GitHub stars](https://img.shields.io/github/stars/NirantK/awesome-project-ideas.svg?cacheSeconds=172800) |
 | [Awesome Rust Machine Learning](https://github.com/vaaaaanquish/Awesome-Rust-MachineLearning) | Machine learning libraries written in Rust. | ![GitHub stars](https://img.shields.io/github/stars/vaaaaanquish/Awesome-Rust-MachineLearning.svg?cacheSeconds=172800) |
+| [FreeQuota](https://github.com/Alain314159/freequota) | Verified free tiers for 628 AI and developer services (462 free), with limits, card requirements and expiry, re-checked daily. | ![GitHub stars](https://img.shields.io/github/stars/Alain314159/freequota.svg?cacheSeconds=172800) |
 
 
 
